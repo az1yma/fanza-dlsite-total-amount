@@ -11,7 +11,7 @@ DLsiteとFANZA(DMM)の購入履歴から累計購入金額を集計し、まと�
 DLsite：123,456円（100作品）
 FANZA(DMM)：234,567円（50件）
 合計：358,023円
-#DLSiteFANZA購入金額
+#DLsiteFANZA購入金額
 ```
 
 ## 導入

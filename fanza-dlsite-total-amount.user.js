@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         fanza-dlsite-total-amount
 // @namespace    fanza-dlsite-total-amount
-// @version      1.0.5
+// @version      1.0.6
 // @description  DLsiteとFANZA(DMM)の購入履歴から累計購入金額を集計し、まとめてツイートできるようにします
 // @license      MIT-0
 // @homepageURL  https://github.com/az1yma/fanza-dlsite-total-amount
@@ -147,7 +147,7 @@
     if (saved.length > 1) {
       lines.push(`合計：${yen(saved.reduce((sum, s) => sum + s.data.total, 0))}`);
     }
-    return `私の累計購入金額\n${lines.join('\n')}\n#DLSiteFANZA購入金額`;
+    return `私の累計購入金額\n${lines.join('\n')}\n#DLsiteFANZA購入金額`;
   }
 
   // ---------- 画面 ----------
