@@ -50,4 +50,6 @@ FANZA(DMM)：234,567円（50件）
 
 Copyright 2026 az1yma
 
-[Apache License 2.0](LICENSE)
+[MIT No Attribution (MIT-0)](LICENSE)
+
+著作権表示なしで、自由に利用・改変・再配布できます。無保証です。
