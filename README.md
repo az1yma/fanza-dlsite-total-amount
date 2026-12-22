@@ -45,3 +45,9 @@ FANZA(DMM)：234,567円（50件）
 
 - [darekasan/dlsite-userbuy](https://github.com/darekasan/dlsite-userbuy)
 - [ekuinox/fanza-total-spending-extension](https://github.com/ekuinox/fanza-total-spending-extension)（Apache-2.0）
+
+## ライセンス
+
+Copyright 2026 az1yma
+
+[Apache License 2.0](LICENSE)

@@ -1,8 +1,9 @@
 // ==UserScript==
 // @name         fanza-dlsite-total-amount
 // @namespace    fanza-dlsite-total-amount
-// @version      1.0.3
+// @version      1.0.4
 // @description  DLsiteとFANZA(DMM)の購入履歴から累計購入金額を集計し、まとめてツイートできるようにします
+// @license      Apache-2.0
 // @homepageURL  https://github.com/az1yma/fanza-dlsite-total-amount
 // @updateURL    https://raw.githubusercontent.com/az1yma/fanza-dlsite-total-amount/main/fanza-dlsite-total-amount.user.js
 // @downloadURL  https://raw.githubusercontent.com/az1yma/fanza-dlsite-total-amount/main/fanza-dlsite-total-amount.user.js
@@ -14,6 +15,9 @@
 // @run-at       document-idle
 // @noframes
 // ==/UserScript==
+
+// Copyright 2026 az1yma
+// SPDX-License-Identifier: Apache-2.0
 
 // 購入履歴のURLとHTML構造は以下を参考にしました。
 //   DLsite: https://github.com/darekasan/dlsite-userbuy
