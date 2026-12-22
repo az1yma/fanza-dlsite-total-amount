@@ -16,7 +16,6 @@
 // @noframes
 // ==/UserScript==
 
-// Copyright 2026 az1yma
 // SPDX-License-Identifier: MIT-0
 
 // 購入履歴のURLとHTML構造は以下を参考にしました。
