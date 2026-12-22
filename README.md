@@ -16,9 +16,13 @@ FANZA(DMM)：234,567円（50件）
 
 ## 導入
 
-1. ChromeにTampermonkeyを入れる
+1. Chromeに[Tampermonkey](https://www.tampermonkey.net/)を入れる
 2. `chrome://extensions` でTampermonkeyの「詳細」を開き、「ユーザー スクリプトを許可する」をオンにする
-3. Tampermonkeyの「新規スクリプトを追加」で、中身をすべて [fanza-dlsite-total-amount.user.js](fanza-dlsite-total-amount.user.js) の内容に置き換えて保存する
+3. 下のリンクをクリックし、開いた画面で「インストール」を押す
+
+### **[▶ クリックしてインストール](https://raw.githubusercontent.com/az1yma/fanza-dlsite-total-amount/main/fanza-dlsite-total-amount.user.js)**
+
+コードが表示されるだけでインストール画面が出ない場合は、1と2を確認してからページを開き直してください。
 
 ## 使い方
 
